@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+# psycopg2-binary # For PostgreSQL
+aiosqlite # For local SQLite dev
+pydantic
+python-multipart
+requests
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
